@@ -1,53 +1,47 @@
-## Ship · learn · repeat
+## Code, curiosity & accessibility
 
 <div align="center">
 
-# luna bhusal
+# Luna Bhusal
 
-> Frontend or full-stack engineer
-
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lunadebugs"><img src="https://www.gitskins.com/api/section/hero?username=lunadebugs&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F319718723%3Fv%3D4" alt="lunadebugs hero visual" /></a>
-</p>
+<img src="https://img.shields.io/badge/%E2%98%BE-Lunar%20Lab-F4B8D2?style=for-the-badge&amp;labelColor=38253D" alt="Lunar Lab" />
 
 </div>
 
-## The current loop
+## What I’m exploring
 
-> Building useful things and learning in public.
+I’m a computer science student building in C and Python. I’m interested in accessible software, computer vision, and computational neuroscience.
 
-- 👥 **22** followers · **57** following
-
-*Small, useful work over vague claims.*
-
-## Things I’m building
+## Projects in practice
 
 <table>
-<tr><td width="32%"><b><a href="https://github.com/lunadebugs/flock-avoid">flock-avoid</a></b></td><td>A selected project from this GitHub profile.<br/><sub>C · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/lunadebugs/nepal-flood-relief">nepal-flood-relief</a></b></td><td>A lightweight, open-source platform providing real-time flood warnings, river conditions, road disruptions, and emergency resources for communities affected by the 2026 Nepal floods.<br/><sub>HTML · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/lunadebugs/c-programming-exercises">c-programming-exercises</a></b></td><td>A selected project from this GitHub profile.<br/><sub>C · 0 stars</sub></td></tr>
+<tr>
+<td width="50%" valign="top"><b><a href="https://github.com/lunadebugs/nepal-flood-relief">Nepal Flood Relief</a></b><br/>An open-source dashboard for flood warnings, river conditions, road disruptions, and emergency resources.</td>
+<td width="50%" valign="top"><b><a href="https://github.com/lunadebugs/flock-avoid">flock-avoid</a></b><br/>A project written in C.</td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="https://github.com/lunadebugs/c-programming-exercises">C Programming Exercises</a></b></td>
+</tr>
 </table>
 
-## Signals
+## Languages & tools
+
+`C` · `Python` · `HTML` · `Make` · `MATLAB`
+
+## GitHub at a glance
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=lunadebugs&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F319718723%3Fv%3D4" alt="lunadebugs stats visual" />
+  <img src="https://www.gitskins.com/api/section/stats?username=lunadebugs&amp;theme=github-dark" alt="GitHub stats for lunadebugs" />
 </p>
 
-<p><code>209 contributions</code> · <code>2 day streak</code></p>
-
-## The shipping calendar
+## Contribution calendar
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=lunadebugs&theme=satan" alt="lunadebugs contribution activity" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=lunadebugs&amp;theme=github-dark" alt="GitHub contribution calendar for lunadebugs" />
 </p>
 
-## Work with me
+## Find me on GitHub
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=lunadebugs&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F319718723%3Fv%3D4" alt="lunadebugs social visual" />
-</p>
+[@lunadebugs](https://github.com/lunadebugs)
 
-<a href="https://github.com/lunadebugs">GitHub</a>
-
-<p align="center"><sub>lajina bhusal · Indie hacker profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=lunadebugs">GitSkins</a></sub></p>
+<p align="center"><sub><a href="https://www.gitskins.com/templates/community-lunar-lab-3v0x">Lunar Lab</a> by <a href="https://www.gitskins.com/creators/lunadebugs">@lunadebugs</a> · Remixed from <a href="https://www.gitskins.com/readme-generator?template=indie-hacker">Indie Hacker</a> by GitSkins</sub></p>
