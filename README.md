@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# lajina bhusal
+# luna bhusal
 
 > Frontend or full-stack engineer
 
