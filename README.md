@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Luna Bhusal</h1>
-  <a href="https://www.pinterest.com/pin/103582860173750796/">
-    <img src="https://i.pinimg.com/736x/d5/de/78/d5de78d777e7447a9f23df828a6ec763.jpg" width="420" alt="Pink artwork from Pinterest" />
+  <a href="https://www.pinterest.com/pin/859624647664113158/">
+    <img src="https://i.pinimg.com/736x/76/b5/fc/76b5fceecead8c1686c57c497e0f38df.jpg" width="420" alt="Solar system artwork from Pinterest" />
   </a>
   <p>Computer science · Accessibility · Research</p>
 </div>
