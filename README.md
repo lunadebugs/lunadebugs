@@ -13,6 +13,8 @@ I’m Luna, a computer science student exploring accessibility, computer vision,
 
 ## ✦ Projects & research
 
+[![GitSkins template author badge](https://www.gitskins.com/api/creators/lunadebugs/badge)](https://www.gitskins.com/creators/lunadebugs)
+
 
 - **[Nepal Flood Relief](https://github.com/lunadebugs/nepal-flood-relief)** — An open-source dashboard for flood warnings, river conditions, road disruptions, and emergency resources.
 - **[flock-avoid](https://github.com/lunadebugs/flock-avoid)** — A project written in C.
