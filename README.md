@@ -1,8 +1,6 @@
 <div align="center">
   <h1>Luna Bhusal</h1>
-  <a href="https://www.pinterest.com/pin/859624647664113158/">
-    <img src="https://i.pinimg.com/736x/76/b5/fc/76b5fceecead8c1686c57c497e0f38df.jpg" width="420" alt="Solar system artwork from Pinterest" />
-  </a>
+  <img src="profile-banner.svg" width="760" alt="Lavender mountain contours and a 21-point hand landmark diagram, inspired by Nepal Flood Relief and AccuSign" />
   <p>Computer science · Accessibility · Research</p>
 </div>
 
