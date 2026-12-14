@@ -1,3 +1,15 @@
+
+
+## ✧ Languages I use
+
+| Language | Where I’ve used it |
+| --- | --- |
+| C | [flock-avoid](https://github.com/lunadebugs/flock-avoid) and [C programming exercises](https://github.com/lunadebugs/c-programming-exercises) |
+| Python | CS50P problem sets |
+| HTML | [Nepal Flood Relief](https://github.com/lunadebugs/nepal-flood-relief) |
+| MATLAB | AccuSign research and data analysis |
+
+For GitHub’s detected languages, open my [Repositories tab](https://github.com/lunadebugs?tab=repositories) and choose **Language**.
 <div align="center">
   <h1>Luna Bhusal</h1>
   <img src="profile-banner.svg" width="760" alt="Lavender mountain contours and a 21-point hand landmark diagram, inspired by Nepal Flood Relief and AccuSign" />
